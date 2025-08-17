@@ -61,6 +61,7 @@ def start_training(char_name: str, char_class: str) -> str:
     чтобы использовать свою суперсилу""")
     print('Если не хочешь тренироваться, введи команду skip.')
     cmd: str = ''
+
     while cmd != 'skip':
         cmd = input('Введи команду: ')
         if cmd == 'attack':
