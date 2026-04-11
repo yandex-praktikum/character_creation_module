@@ -1,4 +1,4 @@
-from random import randint
+from random import randint #Это мой комментарий
 
 
 def attack(char_name, char_class):
